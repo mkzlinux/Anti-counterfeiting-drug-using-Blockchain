@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+# The hymn book is (c) The United Methodist Church, Zimbabwe. Never commit its
+# text or scores: build them locally from your own copy with `npm run data`.
+public/data
+tools/extract/*.pdf
+tools/extract/work
+android/app/src/main/assets/public
+android/app/build
+android/build
+android/.gradle
+android/local.properties
+android/capacitor-cordova-android-plugins
+*.apk
+*.aab
+*.keystore
