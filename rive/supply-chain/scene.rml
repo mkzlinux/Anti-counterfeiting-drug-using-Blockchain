@@ -1,0 +1,223 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:7" styleId="0:5" width="800" height="320" name="Supply Chain" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+        <Fill name="Background"><SolidColor colorValue="FF232F34" name="Color"/></Fill>
+
+        <!-- Heading: swaps to the verified message once all five steps are recorded -->
+        <Text x="400" y="36" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Heading" id="0:20">
+            <TextStylePaint fontSize="20" fontAssetId="0:900" name="Heading Style" id="0:21">
+                <Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill>
+                <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+            </TextStylePaint>
+            <TextValueRun styleId="0:21" text="Every handover is recorded on the blockchain" name="Run"/>
+        </Text>
+        <Text x="400" y="36" opacity="0" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Verified Heading" id="0:22">
+            <TextStylePaint fontSize="20" fontAssetId="0:900" name="Verified Style" id="0:23">
+                <Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill>
+                <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+            </TextStylePaint>
+            <TextValueRun styleId="0:23" text="Verified from raw material to pharmacy" name="Run"/>
+        </Text>
+
+        <!-- Everything that lights up in front of the stations; fades as one before the loop restarts -->
+        <Node name="Lit Front" id="0:30">
+            <Node x="127" y="93" scaleX="0" scaleY="0" name="Badge 1" id="0:31">
+                <Shape name="Tick"><PointsPath name="Path"><StraightVertex x="-5" y="0"/><StraightVertex x="-1.5" y="4"/><StraightVertex x="5" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FF1B2529" name="Color"/></Stroke></Shape>
+                <Shape name="Disc"><Ellipse width="24" height="24" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill><Stroke thickness="3" name="Cutout"><SolidColor colorValue="FF232F34" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="277" y="93" scaleX="0" scaleY="0" name="Badge 2" id="0:32">
+                <Shape name="Tick"><PointsPath name="Path"><StraightVertex x="-5" y="0"/><StraightVertex x="-1.5" y="4"/><StraightVertex x="5" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FF1B2529" name="Color"/></Stroke></Shape>
+                <Shape name="Disc"><Ellipse width="24" height="24" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill><Stroke thickness="3" name="Cutout"><SolidColor colorValue="FF232F34" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="427" y="93" scaleX="0" scaleY="0" name="Badge 3" id="0:33">
+                <Shape name="Tick"><PointsPath name="Path"><StraightVertex x="-5" y="0"/><StraightVertex x="-1.5" y="4"/><StraightVertex x="5" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FF1B2529" name="Color"/></Stroke></Shape>
+                <Shape name="Disc"><Ellipse width="24" height="24" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill><Stroke thickness="3" name="Cutout"><SolidColor colorValue="FF232F34" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="577" y="93" scaleX="0" scaleY="0" name="Badge 4" id="0:34">
+                <Shape name="Tick"><PointsPath name="Path"><StraightVertex x="-5" y="0"/><StraightVertex x="-1.5" y="4"/><StraightVertex x="5" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FF1B2529" name="Color"/></Stroke></Shape>
+                <Shape name="Disc"><Ellipse width="24" height="24" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill><Stroke thickness="3" name="Cutout"><SolidColor colorValue="FF232F34" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="727" y="93" scaleX="0" scaleY="0" name="Badge 5" id="0:35">
+                <Shape name="Tick"><PointsPath name="Path"><StraightVertex x="-5" y="0"/><StraightVertex x="-1.5" y="4"/><StraightVertex x="5" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FF1B2529" name="Color"/></Stroke></Shape>
+                <Shape name="Disc"><Ellipse width="24" height="24" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF6FDC9C" name="Color"/></Fill><Stroke thickness="3" name="Cutout"><SolidColor colorValue="FF232F34" name="Color"/></Stroke></Shape>
+            </Node>
+            <Shape x="100" y="120" name="Ring 1"><Ellipse width="76" height="76" name="Path"/><Stroke thickness="4" cap="round" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:41"/></Stroke></Shape>
+            <Shape x="250" y="120" name="Ring 2"><Ellipse width="76" height="76" name="Path"/><Stroke thickness="4" cap="round" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:42"/></Stroke></Shape>
+            <Shape x="400" y="120" name="Ring 3"><Ellipse width="76" height="76" name="Path"/><Stroke thickness="4" cap="round" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:43"/></Stroke></Shape>
+            <Shape x="550" y="120" name="Ring 4"><Ellipse width="76" height="76" name="Path"/><Stroke thickness="4" cap="round" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:44"/></Stroke></Shape>
+            <Shape x="700" y="120" name="Ring 5"><Ellipse width="76" height="76" name="Path"/><Stroke thickness="4" cap="round" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:45"/></Stroke></Shape>
+        </Node>
+
+        <!-- Icons: dim until the medicine reaches that station -->
+        <Node x="100" y="120" opacity="0.45" name="Icon Raw Material" id="0:51">
+            <Shape name="Molecule Ring"><Polygon points="6" width="26" height="28" name="Path"/><Stroke thickness="2.5" join="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+            <Shape x="17" y="-13" name="Atom"><Ellipse width="7" height="7" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape x="-17" y="13" name="Atom"><Ellipse width="7" height="7" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape name="Bonds"><PointsPath name="Path"><StraightVertex x="11" y="-7"/><StraightVertex x="16" y="-12"/></PointsPath><PointsPath name="Path"><StraightVertex x="-11" y="7"/><StraightVertex x="-16" y="12"/></PointsPath><Stroke thickness="2.5" cap="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+        </Node>
+        <Node x="250" y="120" opacity="0.45" name="Icon Manufacturer" id="0:52">
+            <Shape name="Factory"><PointsPath isClosed="true" name="Path"><StraightVertex x="-17" y="-14"/><StraightVertex x="-10" y="-14"/><StraightVertex x="-9" y="-1"/><StraightVertex x="1" y="-8"/><StraightVertex x="1" y="-1"/><StraightVertex x="11" y="-8"/><StraightVertex x="17" y="-4"/><StraightVertex x="17" y="14"/><StraightVertex x="-17" y="14"/></PointsPath><Stroke thickness="2.5" join="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+            <Shape x="-8" y="7" name="Window"><Rectangle width="4" height="4" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape x="0" y="7" name="Window"><Rectangle width="4" height="4" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape x="8" y="7" name="Window"><Rectangle width="4" height="4" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+        </Node>
+        <Node x="400" y="120" opacity="0.45" name="Icon Administrator" id="0:53">
+            <Shape name="Clipboard"><Rectangle width="26" height="32" cornerRadiusTL="4" name="Path"/><Stroke thickness="2.5" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+            <Shape y="-16" name="Clip"><Rectangle width="12" height="6" cornerRadiusTL="2" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape name="Approval Tick"><PointsPath name="Path"><StraightVertex x="-6" y="2"/><StraightVertex x="-2" y="6"/><StraightVertex x="6" y="-4"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+        </Node>
+        <Node x="550" y="120" opacity="0.45" name="Icon Distributor" id="0:54">
+            <Shape x="-6" y="-3" name="Trailer"><Rectangle width="24" height="20" cornerRadiusTL="2" name="Path"/><Stroke thickness="2.5" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+            <Shape name="Cab"><PointsPath name="Path"><StraightVertex x="6" y="-6"/><StraightVertex x="13" y="-6"/><StraightVertex x="19" y="1"/><StraightVertex x="19" y="7"/><StraightVertex x="6" y="7"/></PointsPath><Stroke thickness="2.5" cap="round" join="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+            <Shape x="-10" y="10" name="Wheel"><Ellipse width="8" height="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape x="11" y="10" name="Wheel"><Ellipse width="8" height="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+        </Node>
+        <Node x="700" y="120" opacity="0.45" name="Icon Pharmacy" id="0:55">
+            <Shape name="Cross"><PointsPath isClosed="true" name="Path"><StraightVertex x="-5" y="-15"/><StraightVertex x="5" y="-15"/><StraightVertex x="5" y="-5"/><StraightVertex x="15" y="-5"/><StraightVertex x="15" y="5"/><StraightVertex x="5" y="5"/><StraightVertex x="5" y="15"/><StraightVertex x="-5" y="15"/><StraightVertex x="-5" y="5"/><StraightVertex x="-15" y="5"/><StraightVertex x="-15" y="-5"/><StraightVertex x="-5" y="-5"/></PointsPath><Stroke thickness="2.5" join="round" name="Stroke"><SolidColor colorValue="FFFFFFFF" name="Color"/></Stroke></Shape>
+        </Node>
+
+        <!-- Station discs: opaque, so the capsule passes behind them -->
+        <Shape y="120" x="100" name="Station 1"><Ellipse width="76" height="76" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+        <Shape y="120" x="250" name="Station 2"><Ellipse width="76" height="76" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+        <Shape y="120" x="400" name="Station 3"><Ellipse width="76" height="76" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+        <Shape y="120" x="550" name="Station 4"><Ellipse width="76" height="76" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+        <Shape y="120" x="700" name="Station 5"><Ellipse width="76" height="76" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+
+        <!-- The medicine -->
+        <Node x="100" y="120" name="Capsule" id="0:60">
+            <Shape x="9" name="Cap"><Rectangle width="18" height="18" linkCornerRadius="false" cornerRadiusTR="9" cornerRadiusBR="9" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill></Shape>
+            <Shape x="-9" name="Body"><Rectangle width="18" height="18" linkCornerRadius="false" cornerRadiusTL="9" cornerRadiusBL="9" name="Path"/><Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="Color"/></Fill></Shape>
+            <Shape name="Outline"><Rectangle width="42" height="24" cornerRadiusTL="12" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF232F34" name="Color"/></Fill></Shape>
+        </Node>
+
+        <!-- Lit things behind the stations: route travelled, ledger blocks and their links -->
+        <Node name="Lit Back" id="0:61">
+            <Shape name="Route Travelled"><PointsPath name="Path"><StraightVertex x="100" y="120"/><StraightVertex x="700" y="120"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:62"/></Stroke></Shape>
+
+            <Node x="100" y="244" opacity="0" name="Block 1" id="0:71">
+                <Text y="-10" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Title"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Title Style" id="0:711"><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/></TextStylePaint><TextValueRun styleId="0:711" text="Block 1" name="Run"/></Text>
+                <Text y="9" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Record"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Record Style" id="0:712"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill></TextStylePaint><TextValueRun styleId="0:712" text="Material supplied" name="Run"/></Text>
+                <Shape name="Card"><Rectangle width="124" height="52" cornerRadiusTL="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="2" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="250" y="244" opacity="0" name="Block 2" id="0:72">
+                <Text y="-10" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Title"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Title Style" id="0:721"><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/></TextStylePaint><TextValueRun styleId="0:721" text="Block 2" name="Run"/></Text>
+                <Text y="9" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Record"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Record Style" id="0:722"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill></TextStylePaint><TextValueRun styleId="0:722" text="Batch produced" name="Run"/></Text>
+                <Shape name="Card"><Rectangle width="124" height="52" cornerRadiusTL="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="2" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="400" y="244" opacity="0" name="Block 3" id="0:73">
+                <Text y="-10" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Title"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Title Style" id="0:731"><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/></TextStylePaint><TextValueRun styleId="0:731" text="Block 3" name="Run"/></Text>
+                <Text y="9" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Record"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Record Style" id="0:732"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill></TextStylePaint><TextValueRun styleId="0:732" text="Batch approved" name="Run"/></Text>
+                <Shape name="Card"><Rectangle width="124" height="52" cornerRadiusTL="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="2" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="550" y="244" opacity="0" name="Block 4" id="0:74">
+                <Text y="-10" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Title"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Title Style" id="0:741"><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/></TextStylePaint><TextValueRun styleId="0:741" text="Block 4" name="Run"/></Text>
+                <Text y="9" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Record"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Record Style" id="0:742"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill></TextStylePaint><TextValueRun styleId="0:742" text="Batch dispatched" name="Run"/></Text>
+                <Shape name="Card"><Rectangle width="124" height="52" cornerRadiusTL="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="2" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/></Stroke></Shape>
+            </Node>
+            <Node x="700" y="244" opacity="0" name="Block 5" id="0:75">
+                <Text y="-10" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Title"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Title Style" id="0:751"><Fill name="Fill"><SolidColor colorValue="FFF9AA33" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/></TextStylePaint><TextValueRun styleId="0:751" text="Block 5" name="Run"/></Text>
+                <Text y="9" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Record"><TextStylePaint fontSize="13" fontAssetId="0:900" name="Record Style" id="0:752"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill></TextStylePaint><TextValueRun styleId="0:752" text="Received in store" name="Run"/></Text>
+                <Shape name="Card"><Rectangle width="124" height="52" cornerRadiusTL="8" name="Path"/><Fill name="Fill"><SolidColor colorValue="FF344955" name="Color"/></Fill><Stroke thickness="2" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/></Stroke></Shape>
+            </Node>
+
+            <!-- Links grow backwards from each new block to the one before it -->
+            <Shape name="Link 2"><PointsPath name="Path"><StraightVertex x="188" y="260"/><StraightVertex x="162" y="260"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:82"/></Stroke></Shape>
+            <Shape name="Link 3"><PointsPath name="Path"><StraightVertex x="338" y="260"/><StraightVertex x="312" y="260"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:83"/></Stroke></Shape>
+            <Shape name="Link 4"><PointsPath name="Path"><StraightVertex x="488" y="260"/><StraightVertex x="462" y="260"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:84"/></Stroke></Shape>
+            <Shape name="Link 5"><PointsPath name="Path"><StraightVertex x="638" y="260"/><StraightVertex x="612" y="260"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FFF9AA33" name="Color"/><TrimPath start="0" end="0" name="Trim" id="0:85"/></Stroke></Shape>
+        </Node>
+
+        <!-- Unlit base: route, role names, empty block slots -->
+        <Shape name="Route"><PointsPath name="Path"><StraightVertex x="100" y="120"/><StraightVertex x="700" y="120"/></PointsPath><Stroke thickness="4" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/></Stroke></Shape>
+
+        <Text x="100" y="182" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Role 1"><TextStylePaint fontSize="15" fontAssetId="0:900" name="Role Style" id="0:91"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/></TextStylePaint><TextValueRun styleId="0:91" text="Raw material" name="Run"/></Text>
+        <Text x="250" y="182" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Role 2"><TextStylePaint fontSize="15" fontAssetId="0:900" name="Role Style" id="0:92"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/></TextStylePaint><TextValueRun styleId="0:92" text="Manufacturer" name="Run"/></Text>
+        <Text x="400" y="182" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Role 3"><TextStylePaint fontSize="15" fontAssetId="0:900" name="Role Style" id="0:93"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/></TextStylePaint><TextValueRun styleId="0:93" text="Administrator" name="Run"/></Text>
+        <Text x="550" y="182" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Role 4"><TextStylePaint fontSize="15" fontAssetId="0:900" name="Role Style" id="0:94"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/></TextStylePaint><TextValueRun styleId="0:94" text="Distributor" name="Run"/></Text>
+        <Text x="700" y="182" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Role 5"><TextStylePaint fontSize="15" fontAssetId="0:900" name="Role Style" id="0:95"><Fill name="Fill"><SolidColor colorValue="FFE8EEF1" name="Color"/></Fill><TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/></TextStylePaint><TextValueRun styleId="0:95" text="Pharmacy" name="Run"/></Text>
+
+        <Shape y="260" name="Empty Slots">
+            <Rectangle x="100" width="124" height="52" cornerRadiusTL="8" name="Slot 1"/>
+            <Rectangle x="250" width="124" height="52" cornerRadiusTL="8" name="Slot 2"/>
+            <Rectangle x="400" width="124" height="52" cornerRadiusTL="8" name="Slot 3"/>
+            <Rectangle x="550" width="124" height="52" cornerRadiusTL="8" name="Slot 4"/>
+            <Rectangle x="700" width="124" height="52" cornerRadiusTL="8" name="Slot 5"/>
+            <Stroke thickness="1.5" name="Stroke"><SolidColor colorValue="FF4A6572" name="Color"/><DashPath name="Dashes"><Dash length="5" name="On"/><Dash length="5" name="Off"/></DashPath></Stroke>
+        </Shape>
+
+        <StateMachine name="State Machine 1" id="0:7">
+            <StateMachineLayer name="Layer 1" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState><StateTransition stateToId="0:12"/></EntryState>
+                <AnimationState x="200" animationId="0:6" id="0:12"/>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <!-- 8 s loop. The capsule arrives at stations 1-5 on frames 16, 92, 164, 236, 308. -->
+        <LinearAnimation loopValue="loop" duration="480" name="Journey" id="0:6">
+            <KeyedObject objectId="0:60"><KeyedProperty property="x">
+                <KeyFrameDouble frame="46" value="100" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="92" value="250" interpolationType="hold"/>
+                <KeyFrameDouble frame="118" value="250" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="164" value="400" interpolationType="hold"/>
+                <KeyFrameDouble frame="190" value="400" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="236" value="550" interpolationType="hold"/>
+                <KeyFrameDouble frame="262" value="550" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="308" value="700"/>
+            </KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:62"><KeyedProperty property="end">
+                <KeyFrameDouble frame="46" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="92" value="0.25" interpolationType="hold"/>
+                <KeyFrameDouble frame="118" value="0.25" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="164" value="0.5" interpolationType="hold"/>
+                <KeyFrameDouble frame="190" value="0.5" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="236" value="0.75" interpolationType="hold"/>
+                <KeyFrameDouble frame="262" value="0.75" interpolationType="cubic"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1"/></KeyFrameDouble>
+                <KeyFrameDouble frame="308" value="1"/>
+            </KeyedProperty></KeyedObject>
+
+            <!-- Rings -->
+            <KeyedObject objectId="0:41"><KeyedProperty property="end"><KeyFrameDouble frame="16" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="0" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="40" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:42"><KeyedProperty property="end"><KeyFrameDouble frame="88" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="0" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="112" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:43"><KeyedProperty property="end"><KeyFrameDouble frame="160" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="0" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="184" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:44"><KeyedProperty property="end"><KeyFrameDouble frame="232" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="0" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="256" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:45"><KeyedProperty property="end"><KeyFrameDouble frame="304" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="0" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="328" value="1"/></KeyedProperty></KeyedObject>
+
+            <!-- Icons brighten, then dim before the loop -->
+            <KeyedObject objectId="0:51"><KeyedProperty property="opacity"><KeyFrameDouble frame="16" value="0.45" interpolationType="linear"/><KeyFrameDouble frame="30" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0.45"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:52"><KeyedProperty property="opacity"><KeyFrameDouble frame="88" value="0.45" interpolationType="linear"/><KeyFrameDouble frame="102" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0.45"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:53"><KeyedProperty property="opacity"><KeyFrameDouble frame="160" value="0.45" interpolationType="linear"/><KeyFrameDouble frame="174" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0.45"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:54"><KeyedProperty property="opacity"><KeyFrameDouble frame="232" value="0.45" interpolationType="linear"/><KeyFrameDouble frame="246" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0.45"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:55"><KeyedProperty property="opacity"><KeyFrameDouble frame="304" value="0.45" interpolationType="linear"/><KeyFrameDouble frame="318" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0.45"/></KeyedProperty></KeyedObject>
+
+            <!-- Blocks drop into their slots -->
+            <KeyedObject objectId="0:71"><KeyedProperty property="opacity"><KeyFrameDouble frame="28" value="0" interpolationType="linear"/><KeyFrameDouble frame="38" value="1"/></KeyedProperty><KeyedProperty property="y"><KeyFrameDouble frame="28" value="244" interpolationType="cubic"><CubicEaseInterpolator x1="0.2" y1="0.8" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="50" value="260"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:72"><KeyedProperty property="opacity"><KeyFrameDouble frame="100" value="0" interpolationType="linear"/><KeyFrameDouble frame="110" value="1"/></KeyedProperty><KeyedProperty property="y"><KeyFrameDouble frame="100" value="244" interpolationType="cubic"><CubicEaseInterpolator x1="0.2" y1="0.8" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="122" value="260"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:73"><KeyedProperty property="opacity"><KeyFrameDouble frame="172" value="0" interpolationType="linear"/><KeyFrameDouble frame="182" value="1"/></KeyedProperty><KeyedProperty property="y"><KeyFrameDouble frame="172" value="244" interpolationType="cubic"><CubicEaseInterpolator x1="0.2" y1="0.8" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="194" value="260"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:74"><KeyedProperty property="opacity"><KeyFrameDouble frame="244" value="0" interpolationType="linear"/><KeyFrameDouble frame="254" value="1"/></KeyedProperty><KeyedProperty property="y"><KeyFrameDouble frame="244" value="244" interpolationType="cubic"><CubicEaseInterpolator x1="0.2" y1="0.8" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="266" value="260"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:75"><KeyedProperty property="opacity"><KeyFrameDouble frame="316" value="0" interpolationType="linear"/><KeyFrameDouble frame="326" value="1"/></KeyedProperty><KeyedProperty property="y"><KeyFrameDouble frame="316" value="244" interpolationType="cubic"><CubicEaseInterpolator x1="0.2" y1="0.8" x2="0.3" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="338" value="260"/></KeyedProperty></KeyedObject>
+
+            <!-- Links -->
+            <KeyedObject objectId="0:82"><KeyedProperty property="end"><KeyFrameDouble frame="118" value="0" interpolationType="linear"/><KeyFrameDouble frame="130" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:83"><KeyedProperty property="end"><KeyFrameDouble frame="190" value="0" interpolationType="linear"/><KeyFrameDouble frame="202" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:84"><KeyedProperty property="end"><KeyFrameDouble frame="262" value="0" interpolationType="linear"/><KeyFrameDouble frame="274" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:85"><KeyedProperty property="end"><KeyFrameDouble frame="334" value="0" interpolationType="linear"/><KeyFrameDouble frame="346" value="1"/></KeyedProperty></KeyedObject>
+
+            <!-- Badges pop with a small overshoot -->
+            <KeyedObject objectId="0:31"><KeyedProperty property="scaleX"><KeyFrameDouble frame="36" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="54" value="1"/></KeyedProperty><KeyedProperty property="scaleY"><KeyFrameDouble frame="36" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="54" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:32"><KeyedProperty property="scaleX"><KeyFrameDouble frame="108" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="126" value="1"/></KeyedProperty><KeyedProperty property="scaleY"><KeyFrameDouble frame="108" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="126" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:33"><KeyedProperty property="scaleX"><KeyFrameDouble frame="180" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="198" value="1"/></KeyedProperty><KeyedProperty property="scaleY"><KeyFrameDouble frame="180" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="198" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:34"><KeyedProperty property="scaleX"><KeyFrameDouble frame="252" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="270" value="1"/></KeyedProperty><KeyedProperty property="scaleY"><KeyFrameDouble frame="252" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="270" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:35"><KeyedProperty property="scaleX"><KeyFrameDouble frame="324" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="342" value="1"/></KeyedProperty><KeyedProperty property="scaleY"><KeyFrameDouble frame="324" value="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.3" y1="1.5" x2="0.6" y2="1"/></KeyFrameDouble><KeyFrameDouble frame="342" value="1"/></KeyedProperty></KeyedObject>
+
+            <!-- Heading swap, then fade the lit layers and restart -->
+            <KeyedObject objectId="0:20"><KeyedProperty property="opacity"><KeyFrameDouble frame="336" value="1" interpolationType="linear"/><KeyFrameDouble frame="346" value="0" interpolationType="hold"/><KeyFrameDouble frame="454" value="0" interpolationType="linear"/><KeyFrameDouble frame="466" value="1"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:22"><KeyedProperty property="opacity"><KeyFrameDouble frame="346" value="0" interpolationType="linear"/><KeyFrameDouble frame="358" value="1" interpolationType="hold"/><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="454" value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:30"><KeyedProperty property="opacity"><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:61"><KeyedProperty property="opacity"><KeyFrameDouble frame="440" value="1" interpolationType="linear"/><KeyFrameDouble frame="464" value="0"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+
+    <FontAsset file="fonts/Inter-subset.ttf" name="Inter" id="0:900"/>
+</Rive>
