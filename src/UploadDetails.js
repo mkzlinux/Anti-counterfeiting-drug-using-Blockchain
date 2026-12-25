@@ -5,7 +5,7 @@ import RmUpload from "./RmUpload";
 import DmUpload from "./DmUpload";
 import DaUpload from "./DaUpload";
 import DdUpload from "./DdUpload";
-import PoUpload from "./PoUpload";
+import PoUpload from "./poUpload";
 
 
 

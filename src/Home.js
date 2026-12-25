@@ -1,10 +1,12 @@
 import React from 'react'
 import "./Home.css"
+import SupplyChain from "./SupplyChain"
 
 
 function Home() {
 	return (
 		<div className="home">
+		<SupplyChain />
 		<div className="drug">
 		<div className="drug_heading">
 			<h1>Verify your Medicine</h1>
